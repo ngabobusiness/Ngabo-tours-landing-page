@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ngabo B.V Tours & Travel</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto 20px;
+    }
+    .btn {
+      display: inline-block;
+      background: #c9a227;
+      color: #000;
+      padding: 12px 24px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .section-title h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+    .about, .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: #f7f7f7;
+      padding: 25px;
+      border-radius: 8px;
+    }
+    .booking-form {
+      background: #f7f7f7;
+      padding: 30px;
+      border-radius: 8px;
+      max-width: 600px;
+      margin: auto;
+    }
+    .booking-form input, .booking-form textarea, .booking-form select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    footer a {
+      color: #c9a227;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <header>
+    <h1>Ngabo B.V Tours & Travel</h1>
+    <p>Experience Uganda and East Africa with trusted, affordable, and unforgettable travel experiences.</p>
+    <a href="#booking" class="btn">Book Your Trip</a>
+  </header>
+
+  <!-- ABOUT US -->
+  <section id="about">
+    <div class="section-title">
+      <h2>About Us</h2>
+      <p>Your reliable partner in tours, travel, and adventure</p>
+    </div>
+    <div class="about">
+      <div class="card">
+        <h3>Who We Are</h3>
+        <p>Ngabo B.V Tours & Travel is a Ugandan-based travel company offering tours, safaris, city experiences, and travel planning services for individuals, families, and corporate clients.</p>
+      </div>
+      <div class="card">
+        <h3>Our Mission</h3>
+        <p>To provide safe, affordable, and memorable travel experiences while promoting Uganda's rich culture, wildlife, and natural beauty.</p>
+      </div>
+      <div class="card">
+        <h3>Why Choose Us</h3>
+        <p>Professional guides, flexible packages, reliable transport, and personalized customer service from start to finish.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="section-title">
+      <h2>Our Services</h2>
+      <p>What we offer</p>
+    </div>
+    <div class="services">
+      <div class="card">Uganda Safaris & Wildlife Tours</div>
+      <div class="card">City Tours & Cultural Experiences</div>
+      <div class="card">Airport Transfers & Car Hire</div>
+      <div class="card">Hotel & Accommodation Booking</div>
+      <div class="card">Corporate & Group Travel</div>
+      <div class="card">Custom Travel Packages</div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="booking">
+    <div class="section-title">
+      <h2>Book a Trip</h2>
+      <p>Tell us where you want to go</p>
+    </div>
+    <form class="booking-form">
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <input type="tel" placeholder="Phone Number" required />
+      <select required>
+        <option value="">Select Service</option>
+        <option>Safari Tour</option>
+        <option>City Tour</option>
+        <option>Airport Transfer</option>
+        <option>Hotel Booking</option>
+        <option>Custom Package</option>
+      </select>
+      <input type="date" required />
+      <textarea rows="4" placeholder="Additional Details"></textarea>
+      <button class="btn" type="submit">Submit Booking</button>
+    </form>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-title">
+      <h2>Contact Us</h2>
+      <p>Get in touch with us today</p>
+    </div>
+    <div class="about">
+      <div class="card">
+        <h3>Phone / WhatsApp</h3>
+        <p>+256 701 457 528</p>
+      </div>
+      <div class="card">
+        <h3>Email</h3>
+        <p>info@ngabotours.com</p>
+      </div>
+      <div class="card">
+        <h3>Location</h3>
+        <p>Kampala, Uganda</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Ngabo B.V Tours & Travel. All Rights Reserved.</p>
+    <p>Powered by Ngabo Business Vanguards</p>
+  </footer>
+
+</body>
+</html>
